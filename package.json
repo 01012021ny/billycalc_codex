@@ -1,0 +1,10 @@
+{
+  "name": "calculator-monster",
+  "private": true,
+  "scripts": {
+    "pages": "node packages/seo/generate-pages-from-keywords.js",
+    "sitemap": "node packages/seo/generate-sitemap.js",
+    "build:seo": "npm run pages && npm run sitemap",
+    "dev": "npm run build:seo && npm --prefix apps/web run dev"
+  }
+}
